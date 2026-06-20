@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+        
+<hibernate-mapping>
+		<class name="SubclassDiscriminator.MovieSeries" table="Movies" discriminator-value="MovieSeries">
+		<id name="id" type="string" length="20">
+		<generator class="assigned"></generator>
+		</id>
+		<discriminator column="category" type="string" length="30"></discriminator>
+		
+		<subclass name="SubclassDiscriminator.Movie" discriminator-value="Movie">
+		<property name="entertainment" type="string" length="30"></property>
+		<property name="crime_thriller" type="string" length="30"></property>
+		</subclass>
+		
+		<subclass name="SubclassDiscriminator.Series" discriminator-value="Series">
+		<property name="romance" type="string" length="30"></property>
+		<property name="horror" type="string" length="30"></property>
+		<property name="documentary" type="string" length="30"></property>
+		</subclass>	
+	</class>
+</hibernate-mapping>

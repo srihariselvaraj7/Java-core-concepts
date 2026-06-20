@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;AnnotationsDemo&apos; to &apos;ManyToManyDemo&apos;" description="Rename resource &apos;AnnotationsDemo&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/AnnotationsDemo" name="ManyToManyDemo" stamp="1720242927321" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;ManyToManyDemo&apos; to &apos;SubclassWithDiscriminatorDemo&apos;" description="Rename resource &apos;ManyToManyDemo&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/ManyToManyDemo" name="SubclassWithDiscriminatorDemo" stamp="1720255095226" updateReferences="true"/>
+</session>

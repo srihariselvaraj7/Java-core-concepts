@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="HibernateClass.StudentInfo" table="StudentInfo">
+        <id name="regno" type="string" length="30">
+            <generator class="assigned">
+            </generator>
+        </id>
+        <property name="name" length="200" type="string"></property>
+        <property name="dept" length="5" type="string"></property>
+        <property name="contact" length="5" type="long"></property>
+    </class>
+</hibernate-mapping>

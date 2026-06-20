@@ -1,0 +1,41 @@
+package SubclassDiscriminator;
+
+import org.hibernate.*;
+import org.hibernate.cfg.Configuration;
+
+public class MovieSeriesMain {
+	
+	public static void main(String args[]) {
+		
+//		Movie m=new Movie();
+//		m.setCrime_thriller("Psycho");
+//		m.setEntertainment("Pk");
+//		
+//		
+//		Series s=new Series();
+//		s.setDocumentary("MS Dhoni");
+//		s.setHorror("Aranmanai");
+//		s.setRomance("VTV");
+		
+		MovieSeries ms=new MovieSeries();
+		ms.setId("M-1");
+		
+		Configuration con=new Configuration();
+		con.configure("SubclassDiscriminator/Movie.cfg.xml");
+		
+		SessionFactory sf=con.buildSessionFactory();
+		Session ses=sf.openSession();
+		Transaction t=ses.beginTransaction();
+		
+		ses.persist(ms);
+		
+		t.commit();
+		
+		sf.close();
+		ses.close();
+		
+		System.out.println("Success");
+				
+	}
+
+}
