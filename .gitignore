@@ -1,12 +1,13 @@
-# Java build files
-target/
-*.class
-
-# IntelliJ IDEA
+# IntelliJ
 .idea/
 *.iml
+out/
 
 # Eclipse
 .classpath
 .project
 .settings/
+
+# Java build
+target/
+*.class
